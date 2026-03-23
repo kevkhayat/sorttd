@@ -1,0 +1,16 @@
+{
+  "name": "Sorttd",
+  "short_name": "Sorttd",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#EBF4FF",
+  "theme_color": "#EBF4FF",
+  "icons": [
+    {
+      "src": "Sorttd_Logo_Final_2x.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
